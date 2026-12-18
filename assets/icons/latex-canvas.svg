@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img"><rect x="4" y="10" width="64" height="52" rx="9" fill="#1B365D"/><rect x="10" y="16" width="16" height="27" rx="3" fill="#E86A4A"/><rect x="29" y="16" width="16" height="12" rx="3" fill="#F0B43B"/><rect x="29" y="31" width="16" height="12" rx="3" fill="#32A89C"/><rect x="48" y="16" width="14" height="27" rx="3" fill="#4B8FD6"/><rect x="10" y="46" width="24" height="10" rx="3" fill="#6DB356"/><rect x="37" y="46" width="25" height="10" rx="3" fill="#DCE8F5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="920" height="200" role="img" aria-label="canvaskit">
+  <title>canvaskit</title>
+  <!-- Canvas grid emblem (left) -->
+  <g transform="translate(8, 12)">
+    <rect x="0" y="0" width="94" height="76" rx="11" fill="#1B365D"/>
+    <!-- Left tall tile (coral) -->
+    <rect x="7" y="7" width="23" height="42" rx="4" fill="#E86A4A"/>
+    <!-- Middle-top tile (amber) -->
+    <rect x="35" y="7" width="24" height="18.5" rx="4" fill="#F0B43B"/>
+    <!-- Middle-bottom tile (teal) -->
+    <rect x="35" y="30.5" width="24" height="18.5" rx="4" fill="#32A89C"/>
+    <!-- Right tall tile (blue) with sticky-note fold -->
+    <path d="M64 11 A4 4 0 0 1 68 7 H83 A4 4 0 0 1 87 11 V39 L77 49 H68 A4 4 0 0 1 64 45 Z" fill="#4B8FD6"/>
+    <path d="M77 49 V41.5 A2.5 2.5 0 0 1 79.5 39 H87 Z" fill="#B6D7F7"/>
+    <!-- Bottom foundation left (sage) -->
+    <rect x="7" y="54" width="37.5" height="15" rx="4" fill="#6DB356"/>
+    <!-- Bottom foundation right (ice blue) -->
+    <rect x="49.5" y="54" width="37.5" height="15" rx="4" fill="#DCE8F5"/>
+  </g>
+  <!-- Wordmark (right) -->
+  <text x="120" y="67" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.8">
+    <tspan fill="#1B365D">canvas</tspan><tspan fill="#D95D39">kit</tspan>
+  </text>
+  <!-- Subtle LaTeX/TikZ tagline bar -->
+  <text x="122" y="88" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.6" fill="#5A6B7C">
+    PLANNING CANVASES FOR LATEX &amp; TIKZ
+  </text>
+</svg>

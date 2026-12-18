@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img"><rect x="4" y="6" width="64" height="60" rx="10" fill="#0F766E"/><rect x="14" y="16" width="44" height="10" rx="3" fill="#FFFFFF"/><rect x="14" y="31" width="44" height="10" rx="3" fill="#99F6E4"/><rect x="14" y="46" width="28" height="10" rx="3" fill="#FDA4AF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 96" width="920" height="192" role="img" aria-label="task-report">
+  <title>task-report</title>
+  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#0F766E"/><rect x="14" y="16" width="44" height="10" rx="3" fill="#FFFFFF"/><rect x="14" y="31" width="44" height="10" rx="3" fill="#99F6E4"/><rect x="14" y="46" width="28" height="10" rx="3" fill="#FDA4AF"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#0F766E">task-</tspan><tspan fill="#E11D48">report</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">COLORFUL LATEX MACROS FOR PROJECT &amp; TASK REPORTS</text>
+</svg>

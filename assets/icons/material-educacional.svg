@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 96" width="1020" height="192" role="img">
+  <g transform="translate(8, 12)">
           <path d="M36 58 C26 52 15 51 6 54 L10 18 C19 15 28 17 36 24 Z" fill="#FDE68A" stroke="#1B4332" stroke-width="2.5" stroke-linejoin="round"/>
           <path d="M36 58 C46 52 57 51 66 54 L62 18 C53 15 44 17 36 24 Z" fill="#A7F3D0" stroke="#1B4332" stroke-width="2.5" stroke-linejoin="round"/>
           <path d="M36 58 C27 49 18 46 11 47 L16 12 C23 11 31 15 36 24 Z" fill="#FFFFFF" stroke="#1B4332" stroke-width="2.5" stroke-linejoin="round"/>
           <path d="M36 58 C45 49 54 46 61 47 L56 12 C49 11 41 15 36 24 Z" fill="#FFFFFF" stroke="#1B4332" stroke-width="2.5" stroke-linejoin="round"/>
           <circle cx="36" cy="11" r="4.5" fill="#D97706"/>
-        </svg>
+        </g>
+  
+          <text x="94" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-0.4">
+            <tspan fill="#1B4332">Material </tspan><tspan fill="#D97706" font-style="italic">Educacional</tspan>
+          </text>
+          <text x="96" y="76" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#5A6B7C">
+            LIVROS, GUIAS E TEXTOS ABERTOS
+          </text>
+</svg>

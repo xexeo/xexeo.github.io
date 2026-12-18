@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img"><rect x="4" y="6" width="64" height="60" rx="10" fill="#0369A1"/><polygon points="36,15 58,26 36,37 14,26" fill="#FFFFFF"/><path d="M22 32 v12 c0 5 28 5 28 0 V32" fill="none" stroke="#FDBA74" stroke-width="4"/><line x1="54" y1="28" x2="54" y2="46" stroke="#EA580C" stroke-width="3.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" width="880" height="192" role="img" aria-label="Guia doTCC">
+  <title>Guia doTCC</title>
+  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#0369A1"/><polygon points="36,15 58,26 36,37 14,26" fill="#FFFFFF"/><path d="M22 32 v12 c0 5 28 5 28 0 V32" fill="none" stroke="#FDBA74" stroke-width="4"/><line x1="54" y1="28" x2="54" y2="46" stroke="#EA580C" stroke-width="3.5"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#0369A1">Guia do</tspan><tspan fill="#EA580C">TCC</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">PLANEJAMENTO E ENTREGA DO PROJETO FINAL DE GRADUAÇÃO</text>
+</svg>
