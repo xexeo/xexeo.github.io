@@ -1,7 +1,626 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geraldo Xexéo — Hub de Projetos, Livros, Canvas e Ferramentas (PESC/COPPE/UFRJ)</title>
+  <meta name="description" content="Portal central dos projetos abertos de Geraldo Xexéo (PESC/COPPE/UFRJ, LUDES, LINE): canvas em LaTeX, BPMN, CoppeTeX, livros abertos, jogos educacionais e ferramentas de pesquisa.">
+  <meta name="author" content="Geraldo Xexéo">
+  <meta name="theme-color" content="#0F2342">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./"><img src="assets/xexeo-logo.svg" alt="Geraldo Xexéo"></a>
+      <nav class="nav-links">
+        <a href="#destaques">Destaques</a>
+        <a href="#catalogo">Catálogo Completo</a>
+        <a href="#laboratorios">Laboratórios</a>
+        <a href="https://xexeo.net">xexeo.net ↗</a>
+        <a href="https://github.com/xexeo">GitHub ↗</a>
+        <span class="lang-switch" aria-label="Idioma">
+          <a href="./" aria-current='page'>PT-BR</a>
+          <a href="en/" >EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Ensino · Pesquisa · Extensão · Código Aberto</div>
+          <h1>Projetos abertos de <em>Geraldo Xexéo</em></h1>
+          <p class="lead">Professor do Programa de Engenharia de Sistemas e Computação (COPPE/UFRJ), atuando na Linha de Engenharia de Dados e Conhecimento e coordenando os laboratórios LUDES e LINE. Explore abaixo todos os sites de canvas, pacotes LaTeX, livros abertos, jogos educacionais e ferramentas de pesquisa.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#catalogo">Explorar os 32 Projetos ↓</a>
+            <a class="btn btn-accent" href="https://xexeo.github.io/MaterialEducacional/">Biblioteca de PDFs ↗</a>
+            <a class="btn btn-secondary" href="https://xexeo.net">Site Pessoal (xexeo.net) ↗</a>
+          </div>
+        </div>
+        <aside class="stats-card">
+          <h2>Ecossistema no GitHub Pages</h2>
+          <div class="stats-grid">
+            <div class="stat"><strong>32</strong><span>Sites Ativos</span></div>
+            <div class="stat"><strong>5</strong><span>Organizações</span></div>
+            <div class="stat"><strong>20+</strong><span>Livros & Guias PDF</span></div>
+            <div class="stat"><strong>13+</strong><span>Canvas em LaTeX</span></div>
+          </div>
+          <div class="lab-pills">
+            <span class="lab-pill">PESC / COPPE / UFRJ</span>
+            <span class="lab-pill">LUDES-PESC</span>
+            <span class="lab-pill">LINE-PESC</span>
+            <span class="lab-pill">COPPE-UFRJ</span>
+            <span class="lab-pill">IC-UFRJ</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="destaques">
+      <div class="wrap">
+        <h2 class="sec-title">Projetos em Destaque</h2>
+        <p class="sec-sub">Ferramentas de planejamento, diagramação em LaTeX/TikZ e biblioteca aberta de ensino e orientação.</p>
+        <div class="featured-grid">
+          <article class="feat-card">
+  <img class="ic" src="assets/icons/latex-canvas.svg" alt="canvaskit (latex-canvas)">
+  <div>
+    <h3>canvaskit (latex-canvas)</h3>
+    <p>Pacote LaTeX/TikZ com 13+ canvas de planejamento (BMC, VPC, Lean, SPC 6 ordens, ENDO-GDC 1.0/2.0, PMC, HoPE, SEMAT, SWOT) e 29 ícones vetoriais.</p>
+    <div class="proj-links">
+      <a class="live" href="https://xexeo.github.io/latex-canvas/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/xexeo/latex-canvas">GitHub ↗</a>
+    </div>
+  </div>
+</article><article class="feat-card">
+  <img class="ic" src="assets/icons/spc.svg" alt="Software Project Canvas">
+  <div>
+    <h3>Software Project Canvas</h3>
+    <p>Ferramenta colaborativa 5W2H para concepção de projetos de software com 6 ordens de preenchimento, manual e modelos.</p>
+    <div class="proj-links">
+      <a class="live" href="https://xexeo.github.io/Software-Project-Canvas/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/xexeo/Software-Project-Canvas">GitHub ↗</a>
+    </div>
+  </div>
+</article><article class="feat-card">
+  <img class="ic" src="assets/icons/endogdc.svg" alt="ENDO-GDC">
+  <div>
+    <h3>ENDO-GDC</h3>
+    <p>Endogenous Game Design Canvas para concepção e análise de jogos educacionais (versão 1.0, tutorial ERSI-RJ e proposta 2.0).</p>
+    <div class="proj-links">
+      <a class="live" href="https://ludes-pesc.github.io/ENDO-GDC/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/LUDES-PESC/ENDO-GDC">GitHub ↗</a>
+    </div>
+  </div>
+</article><article class="feat-card">
+  <img class="ic" src="assets/icons/bpmnx.svg" alt="bpmnx">
+  <div>
+    <h3>bpmnx</h3>
+    <p>Pacote LaTeX/TikZ para diagramas OMG BPMN 2.0 de processos e colaboração, com importação LuaLaTeX (.bpmn/.bpm) e conversor Python.</p>
+    <div class="proj-links">
+      <a class="live" href="https://xexeo.github.io/bpmnx/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/xexeo/bpmnx">GitHub ↗</a>
+    </div>
+  </div>
+</article><article class="feat-card">
+  <img class="ic" src="assets/icons/coppetex.svg" alt="CoppeTeX">
+  <div>
+    <h3>CoppeTeX</h3>
+    <p>Classe e modelos oficiais em LaTeX para teses, dissertações da COPPE e Projetos de Graduação da Escola Politécnica da UFRJ.</p>
+    <div class="proj-links">
+      <a class="live" href="https://coppe-ufrj.github.io/CoppeTeX/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/COPPE-UFRJ/CoppeTeX">GitHub ↗</a>
+    </div>
+  </div>
+</article><article class="feat-card">
+  <img class="ic" src="assets/icons/material-educacional.svg" alt="Material Educacional">
+  <div>
+    <h3>Material Educacional</h3>
+    <p>Biblioteca aberta com 20 PDFs: livros de Engenharia de Software, Análise de Sistemas, Data Warehouse, BMT, guias e dicas.</p>
+    <div class="proj-links">
+      <a class="live" href="https://xexeo.github.io/MaterialEducacional/">Abrir Site ↗</a>
+      <a class="src" href="https://github.com/xexeo/MaterialEducacional">GitHub ↗</a>
+    </div>
+  </div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="catalogo">
+      <div class="wrap">
+        <h2 class="sec-title">Catálogo Completo de Projetos</h2>
+        <p class="sec-sub">Filtre por área ou pesquise por nome, organização ou tema para abrir qualquer página github.io.</p>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos (32)</button><button class="filter-btn" data-filter="canvas">Canvas & Diagramas</button><button class="filter-btn" data-filter="latex">LaTeX</button><button class="filter-btn" data-filter="edu">Livros & Orientação</button><button class="filter-btn" data-filter="ludes">LUDES & Jogos</button><button class="filter-btn" data-filter="tools">Pesquisa & LINE</button>
+          <input class="search-input" id="hub-search" type="search" placeholder="Pesquisar projeto, tema ou organização...">
+        </div>
+        <div class="catalog" id="hub-grid">
+          <article class="proj-card" data-cat="canvas" data-q="canvaskit (latex-canvas) pacote latex/tikz com 13+ canvas de planejamento (bmc, vpc, lean, spc 6 ordens, endo-gdc 1.0/2.0, pmc, hope, semat, swot) e 29 ícones vetoriais. xexeo xexeo/latex-canvas">
+  <div class="proj-head">
+    <img src="assets/icons/latex-canvas.svg" alt="canvaskit (latex-canvas)">
+    <div>
+      <h3>canvaskit (latex-canvas)</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Pacote LaTeX/TikZ com 13+ canvas de planejamento (BMC, VPC, Lean, SPC 6 ordens, ENDO-GDC 1.0/2.0, PMC, HoPE, SEMAT, SWOT) e 29 ícones vetoriais.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/latex-canvas/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/latex-canvas">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="canvas" data-q="software project canvas ferramenta colaborativa 5w2h para concepção de projetos de software com 6 ordens de preenchimento, manual e modelos. xexeo xexeo/software-project-canvas">
+  <div class="proj-head">
+    <img src="assets/icons/spc.svg" alt="Software Project Canvas">
+    <div>
+      <h3>Software Project Canvas</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Ferramenta colaborativa 5W2H para concepção de projetos de software com 6 ordens de preenchimento, manual e modelos.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/Software-Project-Canvas/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/Software-Project-Canvas">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="canvas" data-q="endo-gdc endogenous game design canvas para concepção e análise de jogos educacionais (versão 1.0, tutorial ersi-rj e proposta 2.0). ludes-pesc ludes-pesc/endo-gdc">
+  <div class="proj-head">
+    <img src="assets/icons/endogdc.svg" alt="ENDO-GDC">
+    <div>
+      <h3>ENDO-GDC</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Endogenous Game Design Canvas para concepção e análise de jogos educacionais (versão 1.0, tutorial ERSI-RJ e proposta 2.0).</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/ENDO-GDC/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/ENDO-GDC">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="canvas" data-q="bpmnx pacote latex/tikz para diagramas omg bpmn 2.0 de processos e colaboração, com importação lualatex (.bpmn/.bpm) e conversor python. xexeo xexeo/bpmnx">
+  <div class="proj-head">
+    <img src="assets/icons/bpmnx.svg" alt="bpmnx">
+    <div>
+      <h3>bpmnx</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Pacote LaTeX/TikZ para diagramas OMG BPMN 2.0 de processos e colaboração, com importação LuaLaTeX (.bpmn/.bpm) e conversor Python.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/bpmnx/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/bpmnx">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="latex" data-q="coppetex classe e modelos oficiais em latex para teses, dissertações da coppe e projetos de graduação da escola politécnica da ufrj. coppe-ufrj coppe-ufrj/coppetex">
+  <div class="proj-head">
+    <img src="assets/icons/coppetex.svg" alt="CoppeTeX">
+    <div>
+      <h3>CoppeTeX</h3>
+      <span class="org-tag">COPPE-UFRJ</span>
+    </div>
+  </div>
+  <p>Classe e modelos oficiais em LaTeX para teses, dissertações da COPPE e Projetos de Graduação da Escola Politécnica da UFRJ.</p>
+  <div class="proj-links">
+    <a class="live" href="https://coppe-ufrj.github.io/CoppeTeX/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/COPPE-UFRJ/CoppeTeX">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="latex" data-q="coppebiblatex estilos biblatex/biber compatíveis com a classe coppetex (coppe-numeric e brazilian-coppe). coppe-ufrj coppe-ufrj/coppebiblatex">
+  <div class="proj-head">
+    <img src="assets/icons/coppebiblatex.svg" alt="CoppeBibLaTeX">
+    <div>
+      <h3>CoppeBibLaTeX</h3>
+      <span class="org-tag">COPPE-UFRJ</span>
+    </div>
+  </div>
+  <p>Estilos BibLaTeX/Biber compatíveis com a classe CoppeTeX (coppe-numeric e brazilian-coppe).</p>
+  <div class="proj-links">
+    <a class="live" href="https://coppe-ufrj.github.io/CoppeBibLaTeX/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/COPPE-UFRJ/CoppeBibLaTeX">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="latex" data-q="coop-writing pacote latex para escrita cooperativa com comentários por autor, revisões em linha e modo limpo para submissão. xexeo xexeo/coop-writing">
+  <div class="proj-head">
+    <img src="assets/icons/coop-writing.svg" alt="coop-writing">
+    <div>
+      <h3>coop-writing</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Pacote LaTeX para escrita cooperativa com comentários por autor, revisões em linha e modo limpo para submissão.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/coop-writing/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/coop-writing">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="latex" data-q="pattern-writing-style estilo e macros latex para redação estruturada de padrões de projeto e linguagens de padrões. xexeo xexeo/pattern-writing-style">
+  <div class="proj-head">
+    <img src="assets/icons/pattern-writing-style.svg" alt="pattern-writing-style">
+    <div>
+      <h3>pattern-writing-style</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Estilo e macros LaTeX para redação estruturada de padrões de projeto e linguagens de padrões.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/pattern-writing-style/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/pattern-writing-style">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="latex" data-q="task-report macros latex (mit) com caixas coloridas para relatórios de tarefas, entregas e acompanhamento de projetos. xexeo xexeo/task-report">
+  <div class="proj-head">
+    <img src="assets/icons/task-report.svg" alt="task-report">
+    <div>
+      <h3>task-report</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Macros LaTeX (MIT) com caixas coloridas para relatórios de tarefas, entregas e acompanhamento de projetos.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/task-report/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/task-report">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="material educacional biblioteca aberta com 20 pdfs: livros de engenharia de software, análise de sistemas, data warehouse, bmt, guias e dicas. xexeo xexeo/materialeducacional">
+  <div class="proj-head">
+    <img src="assets/icons/material-educacional.svg" alt="Material Educacional">
+    <div>
+      <h3>Material Educacional</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Biblioteca aberta com 20 PDFs: livros de Engenharia de Software, Análise de Sistemas, Data Warehouse, BMT, guias e dicas.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/MaterialEducacional/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/MaterialEducacional">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="guia pragmático para orientados manual prático para alunos de ic, tcc, mestrado e doutorado sobre rotina de pesquisa, reuniões e defesas. xexeo xexeo/guiadoorientado">
+  <div class="proj-head">
+    <img src="assets/icons/guia-orientado.svg" alt="Guia Pragmático para Orientados">
+    <div>
+      <h3>Guia Pragmático para Orientados</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Manual prático para alunos de IC, TCC, Mestrado e Doutorado sobre rotina de pesquisa, reuniões e defesas.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/GuiaDoOrientado/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/GuiaDoOrientado">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="portal orientação meta-repositório reunindo todos os guias de orientação, tcc, escrita científica, slides e concursos. xexeo xexeo/orientacao">
+  <div class="proj-head">
+    <img src="assets/icons/orientacao.svg" alt="Portal Orientação">
+    <div>
+      <h3>Portal Orientação</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Meta-repositório reunindo todos os guias de orientação, TCC, escrita científica, slides e concursos.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/Orientacao/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/Orientacao">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="dicas para slides acadêmicos guia prático em pdf/latex para apresentações científicas claras em aulas, congressos e bancas. xexeo xexeo/dicasslidesacademicos">
+  <div class="proj-head">
+    <img src="assets/icons/slides-academicos.svg" alt="Dicas para Slides Acadêmicos">
+    <div>
+      <h3>Dicas para Slides Acadêmicos</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Guia prático em PDF/LaTeX para apresentações científicas claras em aulas, congressos e bancas.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/DicasSlidesAcademicos/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/DicasSlidesAcademicos">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="dicas de escrita científica recomendações objetivas de estrutura, clareza e estilo para artigos, dissertações e teses. xexeo xexeo/dicasdeescritacientifica">
+  <div class="proj-head">
+    <img src="assets/icons/escrita-cientifica.svg" alt="Dicas de Escrita Científica">
+    <div>
+      <h3>Dicas de Escrita Científica</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Recomendações objetivas de estrutura, clareza e estilo para artigos, dissertações e teses.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/DicasDeEscritaCientifica/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/DicasDeEscritaCientifica">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="guia da realização do tcc roteiro completo do tema à defesa do trabalho de conclusão de curso. xexeo xexeo/guia-da-realizacao-do-tcc">
+  <div class="proj-head">
+    <img src="assets/icons/guia-tcc.svg" alt="Guia da Realização do TCC">
+    <div>
+      <h3>Guia da Realização do TCC</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Roteiro completo do tema à defesa do Trabalho de Conclusão de Curso.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/Guia-da-Realizacao-do-TCC/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/Guia-da-Realizacao-do-TCC">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="dicas para prova de aula estratégias e plano de aula para a prova didática em concursos para professor universitário. xexeo xexeo/dicasconcursoprovadeaula">
+  <div class="proj-head">
+    <img src="assets/icons/prova-de-aula.svg" alt="Dicas para Prova de Aula">
+    <div>
+      <h3>Dicas para Prova de Aula</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Estratégias e plano de aula para a prova didática em concursos para professor universitário.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/DicasConcursoProvaDeAula/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/DicasConcursoProvaDeAula">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="research tools lista curada de ferramentas para pesquisadores de ciência da computação. xexeo xexeo/research-tools">
+  <div class="proj-head">
+    <img src="assets/icons/research-tools.svg" alt="Research Tools">
+    <div>
+      <h3>Research Tools</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Lista curada de ferramentas para pesquisadores de Ciência da Computação.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/Research-Tools/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/Research-Tools">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="edu" data-q="computação 1 em python (ic/ufrj) material do curso de computação 1 em python. ic-ufrj ic-ufrj/python">
+  <div class="proj-head">
+    <img src="assets/icons/ic-python.svg" alt="Computação 1 em Python (IC/UFRJ)">
+    <div>
+      <h3>Computação 1 em Python (IC/UFRJ)</h3>
+      <span class="org-tag">ic-ufrj</span>
+    </div>
+  </div>
+  <p>Material do curso de Computação 1 em Python.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ic-ufrj.github.io/python/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/ic-ufrj/python">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="decs (declarative ecs) motor e repositório complementar do modelo declarativo entity-component-system para descrição de jogos. ludes-pesc ludes-pesc/decs">
+  <div class="proj-head">
+    <img src="assets/icons/decs.svg" alt="DECS (Declarative ECS)">
+    <div>
+      <h3>DECS (Declarative ECS)</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Motor e repositório complementar do modelo declarativo Entity-Component-System para descrição de jogos.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/DECS/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/DECS">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="jogo-livro: análise de sistemas jogo-livro interativo no navegador para o ensino de análise de sistemas (ludes). ludes-pesc ludes-pesc/jogo-livro-ensino-analise-sistemas">
+  <div class="proj-head">
+    <img src="assets/icons/jogo-livro.svg" alt="Jogo-Livro: Análise de Sistemas">
+    <div>
+      <h3>Jogo-Livro: Análise de Sistemas</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Jogo-livro interativo no navegador para o ensino de Análise de Sistemas (LUDES).</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/jogo-livro-ensino-analise-sistemas/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/jogo-livro-ensino-analise-sistemas">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="processchallenge jogo educacional do ludes para fixação de modelagem de processos em bpmn. ludes-pesc ludes-pesc/processchallenge">
+  <div class="proj-head">
+    <img src="assets/icons/processchallenge.svg" alt="ProcessChallenge">
+    <div>
+      <h3>ProcessChallenge</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Jogo educacional do LUDES para fixação de modelagem de processos em BPMN.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/ProcessChallenge/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/ProcessChallenge">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="sprintpanic jogo de simulação de scrum desenvolvido no ludes/pesc/coppe/ufrj. ludes-pesc ludes-pesc/sprintpanic">
+  <div class="proj-head">
+    <img src="assets/icons/sprintpanic.svg" alt="SprintPanic">
+    <div>
+      <h3>SprintPanic</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Jogo de simulação de Scrum desenvolvido no LUDES/PESC/COPPE/UFRJ.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/SprintPanic/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/SprintPanic">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="gameontology (owl) ontologia formal em owl de mecânicas de jogos desenvolvida no ludes. ludes-pesc ludes-pesc/gameontology">
+  <div class="proj-head">
+    <img src="assets/icons/gameontology.svg" alt="GameOntology (OWL)">
+    <div>
+      <h3>GameOntology (OWL)</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Ontologia formal em OWL de mecânicas de jogos desenvolvida no LUDES.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/GameOntology/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/GameOntology">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="dynamics vocabulary dados de grupos focais e questionários bilíngues (en/pt) sobre vocabulário de dinâmicas de jogos. ludes-pesc ludes-pesc/dynamicsvocabulary">
+  <div class="proj-head">
+    <img src="assets/icons/dynamicsvocabulary.svg" alt="Dynamics Vocabulary">
+    <div>
+      <h3>Dynamics Vocabulary</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Dados de grupos focais e questionários bilíngues (EN/PT) sobre vocabulário de dinâmicas de jogos.</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/DynamicsVocabulary/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/DynamicsVocabulary">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="ludes" data-q="game quality assessment estudo e scripts python de medidas quantitativas de qualidade de jogos (ludes). ludes-pesc ludes-pesc/gamequalityassessment">
+  <div class="proj-head">
+    <img src="assets/icons/gamequality.svg" alt="Game Quality Assessment">
+    <div>
+      <h3>Game Quality Assessment</h3>
+      <span class="org-tag">LUDES-PESC</span>
+    </div>
+  </div>
+  <p>Estudo e scripts Python de medidas quantitativas de qualidade de jogos (LUDES).</p>
+  <div class="proj-links">
+    <a class="live" href="https://ludes-pesc.github.io/GameQualityAssessment/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LUDES-PESC/GameQualityAssessment">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="intervention sample planner planejamento de tamanho de amostra, poder estatístico e blueprint educacional para estudos de intervenção. xexeo xexeo/interventionsampleplanner">
+  <div class="proj-head">
+    <img src="assets/icons/sample-planner.svg" alt="Intervention Sample Planner">
+    <div>
+      <h3>Intervention Sample Planner</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Planejamento de tamanho de amostra, poder estatístico e blueprint educacional para estudos de intervenção.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/InterventionSamplePlanner/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/InterventionSamplePlanner">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="experiment calculator planejador de experimentos discretos em python/tkinter para espaços combinatórios grandes. xexeo xexeo/experiment_calculator">
+  <div class="proj-head">
+    <img src="assets/icons/experiment-calc.svg" alt="Experiment Calculator">
+    <div>
+      <h3>Experiment Calculator</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Planejador de experimentos discretos em Python/Tkinter para espaços combinatórios grandes.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/Experiment_Calculator/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/Experiment_Calculator">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="rulebook corpus tools ferramentas python cli/gui para construção de corpus de manuais de jogos de tabuleiro com metadados do bgg. xexeo xexeo/rulebook_corpus_tools">
+  <div class="proj-head">
+    <img src="assets/icons/rulebook-corpus.svg" alt="Rulebook Corpus Tools">
+    <div>
+      <h3>Rulebook Corpus Tools</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Ferramentas Python CLI/GUI para construção de corpus de manuais de jogos de tabuleiro com metadados do BGG.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/rulebook_corpus_tools/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/rulebook_corpus_tools">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="mafiascopereview portal interativo da revisão de escopo sobre estratégias de blefe e engano em jogos mafia/werewolf. xexeo xexeo/mafiascopereview">
+  <div class="proj-head">
+    <img src="assets/icons/mafia-scope.svg" alt="MafiaScopeReview">
+    <div>
+      <h3>MafiaScopeReview</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Portal interativo da revisão de escopo sobre estratégias de blefe e engano em jogos Mafia/Werewolf.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/MafiaScopeReview/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/MafiaScopeReview">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="til (today i learned) notas técnicas curtas sobre latex, github, ficção interativa, cores e computação. xexeo xexeo/til">
+  <div class="proj-head">
+    <img src="assets/icons/til.svg" alt="TIL (Today I Learned)">
+    <div>
+      <h3>TIL (Today I Learned)</h3>
+      <span class="org-tag">xexeo</span>
+    </div>
+  </div>
+  <p>Notas técnicas curtas sobre LaTeX, GitHub, Ficção Interativa, cores e computação.</p>
+  <div class="proj-links">
+    <a class="live" href="https://xexeo.github.io/til/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/xexeo/til">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="dados exercícios texto (line) bases de teste (cystic fibrosis) e materiais para a disciplina de busca e mineração de texto (line/pesc). line-pesc line-pesc/dados-exercicios-texto">
+  <div class="proj-head">
+    <img src="assets/icons/dados-texto.svg" alt="Dados Exercícios Texto (LINE)">
+    <div>
+      <h3>Dados Exercícios Texto (LINE)</h3>
+      <span class="org-tag">LINE-PESC</span>
+    </div>
+  </div>
+  <p>Bases de teste (Cystic Fibrosis) e materiais para a disciplina de Busca e Mineração de Texto (LINE/PESC).</p>
+  <div class="proj-links">
+    <a class="live" href="https://line-pesc.github.io/Dados-Exercicios-Texto/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LINE-PESC/Dados-Exercicios-Texto">GitHub ↗</a>
+  </div>
+</article><article class="proj-card" data-cat="tools" data-q="line nlp benchmarks resultados reportados em benchmarks clássicos de pln e mineração de texto (20 newsgroups, bibsonomy). line-pesc line-pesc/nlp-benchmarks">
+  <div class="proj-head">
+    <img src="assets/icons/nlp-benchmarks.svg" alt="LINE NLP Benchmarks">
+    <div>
+      <h3>LINE NLP Benchmarks</h3>
+      <span class="org-tag">LINE-PESC</span>
+    </div>
+  </div>
+  <p>Resultados reportados em benchmarks clássicos de PLN e mineração de texto (20 Newsgroups, BibSonomy).</p>
+  <div class="proj-links">
+    <a class="live" href="https://line-pesc.github.io/nlp-benchmarks/">Abrir Site ↗</a>
+    <a class="src" href="https://github.com/LINE-PESC/nlp-benchmarks">GitHub ↗</a>
+  </div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="laboratorios">
+      <div class="wrap">
+        <h2 class="sec-title">Laboratórios & Organizações</h2>
+        <p class="sec-sub">Pesquisa e ensino vinculados ao Programa de Engenharia de Sistemas e Computação, COPPE, Universidade Federal do Rio de Janeiro.</p>
+        <div class="labs-grid">
+          <article class="lab-card">
+            <h3>LUDES — Ludologia, Engenharia e Simulação</h3>
+            <p>Jogos educacionais, design endógeno (ENDO-GDC), ontologias de jogos, ficção interativa e simulação.</p>
+            <a href="https://github.com/LUDES-PESC">github.com/LUDES-PESC ↗</a>
+          </article>
+          <article class="lab-card">
+            <h3>LINE — Informação Não Estruturada</h3>
+            <p>Busca e mineração de texto, recuperação de informação, processamento de linguagem natural e benchmarks.</p>
+            <a href="https://github.com/LINE-PESC">github.com/LINE-PESC ↗</a>
+          </article>
+          <article class="lab-card">
+            <h3>COPPE-UFRJ — Ferramentas Acadêmicas</h3>
+            <p>Modelos oficiais de teses, dissertações e bibliografia (CoppeTeX e CoppeBibLaTeX) para a comunidade da UFRJ.</p>
+            <a href="https://github.com/COPPE-UFRJ">github.com/COPPE-UFRJ ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/xexeo-logo.svg" alt="Geraldo Xexéo">
+        <p>© 2026 <a href="https://xexeo.net">Geraldo Xexéo</a> · Programa de Engenharia de Sistemas e Computação, COPPE, Universidade Federal do Rio de Janeiro.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://xexeo.net">xexeo.net ↗</a>
+        <a href="https://github.com/xexeo">GitHub ↗</a>
+        <a href="https://github.com/LUDES-PESC">LUDES-PESC ↗</a>
+        <a href="https://github.com/LINE-PESC">LINE-PESC ↗</a>
+        <a href="https://github.com/COPPE-UFRJ">COPPE-UFRJ ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#hub-grid .proj-card');
+    const search = document.getElementById('hub-search');
+    let cur = 'all';
+    function apply() {
+      const q = search.value.trim().toLowerCase();
+      cards.forEach(c => {
+        const okCat = cur === 'all' || c.dataset.cat === cur;
+        const okQ = !q || c.dataset.q.includes(q);
+        c.style.display = (okCat && okQ) ? 'flex' : 'none';
+      });
+    }
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      cur = b.dataset.filter;
+      apply();
+    }));
+    search.addEventListener('input', apply);
+  </script>
 </body>
 </html>
