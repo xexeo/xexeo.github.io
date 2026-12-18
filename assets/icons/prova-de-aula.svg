@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 96" width="920" height="192" role="img" aria-label="Prova deAula">
-  <title>Prova deAula</title>
-  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#7C2D12"/><rect x="12" y="14" width="48" height="30" rx="3" fill="#0F766E" stroke="#FDBA74" stroke-width="2.5"/><path d="M20 26 h18 M20 34 h28" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/><circle cx="36" cy="55" r="5" fill="#FDBA74"/></g>
-  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
-    <tspan fill="#7C2D12">Prova de</tspan><tspan fill="#0D9488">Aula</tspan>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 96" width="1280" height="192" role="img" aria-label="Prova de Aula">
+  <title>Prova de Aula</title>
+  <g transform="translate(8, 10)">
+    <rect x="0" y="0" width="76" height="76" rx="14" fill="#FB923C"/>
+    <rect x="9" y="12" width="58" height="38" rx="5" fill="#0D9488" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M18 40 l7-16 l7 16 M20.5 34 h9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 27 h20 M38 34 h15 M38 41 h18" stroke="#CCFBF1" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22 54 h32 l5 16 h-42 z" fill="#FDE68A"/>
+    <circle cx="62" cy="14" r="12" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+    <path d="M62 8 v6 l4 3" fill="none" stroke="#F97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="104" y="52" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#0F766E">Prova de </tspan><tspan fill="#F97316">Aula</tspan>
   </text>
-  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">DICAS PARA CONCURSOS DE PROFESSOR UNIVERSITÁRIO</text>
+  <text x="106" y="76" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">GUIA PARA PROVAS DE AULA EM CONCURSOS PÚBLICOS</text>
 </svg>
