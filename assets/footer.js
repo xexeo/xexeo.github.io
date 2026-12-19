@@ -70,9 +70,7 @@
 
   var inst = document.createElement('p');
   inst.className = 'xf-inst';
-  inst.textContent = pt
-    ? 'Programa de Engenharia de Sistemas e Computação · COPPE · Universidade Federal do Rio de Janeiro'
-    : 'Systems Engineering and Computer Science Program (PESC) · COPPE · Federal University of Rio de Janeiro';
+  inst.textContent = 'Programa de Engenharia de Sistemas e Computação · COPPE · Universidade Federal do Rio de Janeiro';
   box.appendChild(inst);
 
   function mount() { document.body.appendChild(style); document.body.appendChild(box); }
