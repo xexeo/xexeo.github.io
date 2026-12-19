@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="176" viewBox="0 0 665 176" role="img">
   <title>ModelTeX</title>
   <!-- Icon badge -->
-  <g transform="translate(16 18) scale(2.25)">
+  <g transform="translate(12 16) scale(2.25)">
     <rect x="2" y="2" width="60" height="60" rx="12" fill="#FFFFFF" stroke="#1B2540" stroke-width="2.5"/>
-    <g stroke="#1B2540" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M27 20h10"/>
-      <path d="M35 17.5L38 20l-3 2.5"/>
-      <path d="M19 27v9"/>
-      <path d="M16.5 34L19 37l2.5-3"/>
-      <path d="M28 45h9"/>
-      <path d="M35 42.5L38 45l-3 2.5"/>
-      <path d="M45 27.5v9.5"/>
+    <g stroke="#1B2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M27 20h9"/>
+      <path d="M33.5 17.5L36.5 20l-3 2.5"/>
+      <path d="M19 27v8.5"/>
+      <path d="M16.5 33L19 36l2.5-3"/>
+      <path d="M28 45h8.5"/>
+      <path d="M34 42.5L37 45l-3 2.5"/>
+      <path d="M45 27.5v9"/>
+      <path d="M42.5 34L45 37l2.5-3"/>
     </g>
     <rect x="11" y="13" width="16" height="14" rx="2.5" fill="#EEEAFC" stroke="#5B3FC4" stroke-width="2.4"/>
     <circle cx="45" cy="20" r="7.2" fill="#E9F5F2" stroke="#2E7D6B" stroke-width="2.4"/>
-    <polygon points="19,37 28,45 19,53 10,45" fill="#FDF0E6" stroke="#D35400" stroke-width="2.4" stroke-linejoin="round"/>
-    <rect x="38" y="38.5" width="14.5" height="13" rx="3.5" fill="#EAF3FB" stroke="#1F6FB2" stroke-width="2.4"/>
-    <circle cx="52.5" cy="11.5" r="3.2" fill="#E08A2E"/>
+    <polygon points="19,36.5 27.5,45 19,53.5 10.5,45" fill="#FDF0E6" stroke="#D35400" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="37.5" y="38.5" width="15" height="13" rx="3.5" fill="#EAF3FB" stroke="#1F6FB2" stroke-width="2.4"/>
   </g>
   <!-- Wordmark with classic lowered E in TeX -->
-  <text x="192" y="106" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="92" font-weight="700" letter-spacing="-2">Model<tspan fill="#5B3FC4" dx="2">T</tspan><tspan fill="#5B3FC4" dy="14" dx="-4">E</tspan><tspan fill="#5B3FC4" dy="-14" dx="-4">X</tspan></text>
-  <!-- Accent underline & subtitle -->
-  <rect x="196" y="126" width="52" height="4" rx="2" fill="#E08A2E"/>
-  <text x="260" y="135" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="2.8">LATEX / TIKZ MODELING DIAGRAMS</text>
+  <text x="184" y="94" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="86" font-weight="700" letter-spacing="-1.5">Model<tspan fill="#5B3FC4" dx="3">T</tspan><tspan fill="#5B3FC4" dy="12" dx="-1">E</tspan><tspan fill="#5B3FC4" dy="-12" dx="1">X</tspan></text>
+  <!-- Accent bar & subtitle -->
+  <rect x="188" y="131" width="44" height="4" rx="2" fill="#E08A2E"/>
+  <text x="246" y="140" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.1">LATEX / TIKZ MODELING DIAGRAMS</text>
 </svg>
