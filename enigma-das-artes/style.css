@@ -1,24 +1,24 @@
 :root {
   --brand: #16110E;
-  --accent: #0F6E5D;
+  --accent: #0B7365;
   --ink: #29201B;
   --soft: #5C4F46;
   --bg: #FFFFFF;
   --surface: #FFF6EA;
-  --tint: #E9F5F2;
-  --border: #E7D8C5;
-  --nav-bg: rgba(22, 17, 14, 0.96);
-  --nav-border: rgba(255, 246, 234, 0.16);
+  --tint: #F7E4C6;
+  --border: #E5CFB0;
+  --nav-bg: rgba(181, 96, 49, 0.97);
+  --nav-border: rgba(22, 17, 14, 0.16);
   --nav-ink: #FFF6EA;
-  --nav-link: #D8CBB8;
-  --hero-bg: radial-gradient(circle at 82% 20%, rgba(15, 110, 93, 0.34), transparent 44%), radial-gradient(circle at 12% 84%, rgba(180, 83, 9, 0.25), transparent 42%), linear-gradient(135deg, #16110E 0%, #2A1F18 58%, #103A33 100%);
-  --hero-ink: #FFF6EA;
-  --hero-soft: #E5D9C8;
-  --eyebrow: #F59E0B;
+  --nav-link: #FBEAD2;
+  --hero-bg: radial-gradient(circle at 84% 22%, rgba(11, 115, 101, 0.26), transparent 44%), linear-gradient(135deg, #C87240 0%, #B56031 60%, #994D24 100%);
+  --hero-ink: #FFF8EE;
+  --hero-soft: #FDEBD4;
+  --eyebrow: #F5D8A7;
   --hero-card-bg: #FFF6EA;
-  --hero-card-border: rgba(245, 158, 11, 0.35);
+  --hero-card-border: rgba(22, 17, 14, 0.22);
   --metric-bg: #FFFFFF;
-  --metric-border: #E7D8C5;
+  --metric-border: #E5CFB0;
   --metric-strong: #16110E;
   --metric-span: #5C4F46;
 }
