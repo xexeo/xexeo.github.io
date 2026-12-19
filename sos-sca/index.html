@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOS-SCA — Jogo Sério para Atendimento à Síndrome Coronariana Aguda</title>
+  <meta name="description" content="Jogo sério educacional em Ren'Py e Python com empacotamento SCORM para treinamento de profissionais de saúde no diagnóstico e manejo da Síndrome Coronariana Aguda.">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/sos-sca/">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/sos-sca/en/">
+  <link rel="icon" type="image/svg+xml" href="https://xexeo.github.io/assets/favicon.svg">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="logo.svg" alt="SOS-SCA">
+        <span>SOS-SCA</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#properties">Propriedades</a>
+        <a href="#architecture">Arquitetura</a>
+        <a href="#publications">Publicações</a>
+        <a href="https://xexeo.github.io/#proprietarios">xexeo.github.io ↗</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page">PT-BR</a>
+          <a href="en/">EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Jogo Sério em Saúde · LUDES / COPPE / Medicina / EBA · UFRJ</div>
+          <h1>Simulação clínica para o atendimento rápido à Síndrome Coronariana Aguda</h1>
+          <p class="lead">O SOS-SCA é um jogo sério no formato de visual novel com minijogos clínicos, criado para treinar profissionais e estudantes de saúde no reconhecimento, classificação e tomada de decisão terapêutica em urgências cardiológicas.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://doi.org/10.5753/sbgames.2026.23286" rel="noopener" target="_blank">Artigo SBGames 2026 (DOI) ↗</a>
+            <a class="btn btn-secondary" href="https://ludes.cos.ufrj.br" rel="noopener" target="_blank">Laboratório LUDES ↗</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <img class="logo-main" src="logo.svg" alt="SOS-SCA logo">
+          <div class="metrics">
+            <div class="metric"><strong>Ren'Py 8.3</strong><span>Engine + Python</span></div>
+            <div class="metric"><strong>SCORM</strong><span>Integração LMS/Moodle</span></div>
+            <div class="metric"><strong>LUDES-GD</strong><span>Processo iterativo</span></div>
+            <div class="metric"><strong>SBGames</strong><span>Publicado em 2026</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="properties">
+      <div class="wrap">
+        <h2 class="sec-title">Propriedades do Jogo</h2>
+        <p class="sec-sub">Aprovado no edital Projetos Especiais da UFRJ, unindo COPPE, Faculdade de Medicina, Escola de Belas Artes, Parque Tecnológico e diretrizes da SOCERJ.</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Casos Realistas</span>
+            <h3>Simulação segura em UPA</h3>
+            <p>Reproduz cenários clínicos de urgência com pacientes distintos (<code>antonio.rpy</code>, <code>claudio.rpy</code>, <code>maria.rpy</code>), treinando anamnese, leitura de ECG e conduta terapêutica.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Metodologia</span>
+            <h3>LUDES-GD & Play Your Process</h3>
+            <p>Desenvolvido em ciclos incrementais com médicos cardiologistas, designers e engenheiros, traduzindo protocolos clínicos reais em mecânicas jogáveis.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Ensino Integrado</span>
+            <h3>Empacotamento SCORM</h3>
+            <p>Inclui manifesto <code>imsmanifest.xml</code> para integração direta em ambientes virtuais de aprendizagem (como Moodle) e controle de progresso de turmas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="architecture">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura do Jogo</h2>
+        <p class="sec-sub">Construído sobre Ren'Py 8.3.4 e Python com separação limpa entre roteiros clínicos modulares, interface customizada e camada de distribuição web/SCORM.</p>
+        <div class="arch-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img">
+  <title>SOS-SCA Architecture (Ren'Py 8.3.4 + Python + SCORM)</title>
+  <rect x="0" y="0" width="900" height="220" rx="12" fill="#FDF7F7"/>
+  <rect x="24" y="24" width="250" height="172" rx="10" fill="#14213D"/>
+  <text x="42" y="54" fill="#F87171" font-size="12" font-weight="700">CAMADA DE CASOS CLÍNICOS</text>
+  <text x="42" y="82" fill="#fff" font-size="13" font-weight="600">• script.rpy (Fluxo Principal)</text>
+  <text x="42" y="106" fill="#E2E8F0" font-size="12.5">• antonio.rpy (Caso 1)</text>
+  <text x="42" y="128" fill="#E2E8F0" font-size="12.5">• claudio.rpy (Caso 2)</text>
+  <text x="42" y="150" fill="#E2E8F0" font-size="12.5">• maria.rpy (Caso 3)</text>
+  <text x="42" y="176" fill="#94A3B8" font-size="11.5">Protocolos SCA / SOCERJ</text>
+
+  <path d="M276 110h34m-7-6 7 6-7 6" stroke="#C1121F" stroke-width="2.5" fill="none"/>
+
+  <rect x="314" y="24" width="272" height="172" rx="10" fill="#FFFFFF" stroke="#C1121F" stroke-width="2"/>
+  <text x="332" y="54" fill="#C1121F" font-size="12" font-weight="700">MOTOR REN'PY 8.3.4 + PYTHON</text>
+  <text x="332" y="82" fill="#14213D" font-size="13" font-weight="600">• Visual Novel Interativa</text>
+  <text x="332" y="106" fill="#475569" font-size="12.5">• Minijogos (Triagem, ECG, Conduta)</text>
+  <text x="332" y="128" fill="#475569" font-size="12.5">• Telas customizadas (screens.rpy)</text>
+  <text x="332" y="150" fill="#475569" font-size="12.5">• Avaliação de tempo e decisão</text>
+  <text x="332" y="176" fill="#64748B" font-size="11.5">Processo LUDES-GD · Play Your Process</text>
+
+  <path d="M588 110h34m-7-6 7 6-7 6" stroke="#C1121F" stroke-width="2.5" fill="none"/>
+
+  <rect x="626" y="24" width="250" height="172" rx="10" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+  <text x="644" y="54" fill="#14213D" font-size="12" font-weight="700">DISTRIBUIÇÃO &amp; LMS</text>
+  <text x="644" y="82" fill="#14213D" font-size="13" font-weight="600">• Pacote SCORM</text>
+  <text x="644" y="104" fill="#475569" font-size="12">(imsmanifest.xml → Moodle/AVA)</text>
+  <text x="644" y="132" fill="#14213D" font-size="13" font-weight="600">• Web / Desktop</text>
+  <text x="644" y="154" fill="#475569" font-size="12">Progressive download + tradução</text>
+  <text x="644" y="176" fill="#64748B" font-size="11.5">(dialogue.tab)</text>
+</svg>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Separação de Roteiros e UI</h3>
+            <p>Cada caso clínico vive em um módulo <code>.rpy</code> independente conectado ao orquestrador <code>script.rpy</code>, enquanto <code>screens.rpy</code> e <code>gui.rpy</code> implementam a interface médica e os minijogos interativos.</p>
+          </article>
+          <article class="card">
+            <h3>Suporte a Localização e Streaming</h3>
+            <p>Textos de diálogo estruturados em <code>dialogue.tab</code> e manifesto <code>progressive_download.txt</code> otimizam o carregamento na web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="wrap">
+        <h2 class="sec-title">Publicação Científica (DOI verificado)</h2>
+        <p class="sec-sub">Referência verificada diretamente via <code>doi.org</code>:</p>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <strong>[SOS-SCA] Jogo Educacional sobre o Atendimento à Síndrome Coronariana Aguda</strong>
+            <span class="meta">Antonio Pena, Caroline Lima, Camila Lopes, Daniel Martins, José Gomes, Julia Marques, Mariara Marques, Ryan Dias, Samuel Araújo, Thomas Cardoso, Alexandre Vaz, Ana Maria Tavares Cavalcanti, Gláucia Maria Moraes de Oliveira, Paolo Blanco Villela, Thais Salim, Geraldo Xexéo. <em>Anais do XXV Simpósio Brasileiro de Jogos e Entretenimento Digital (SBGames 2026)</em>, pp. 2683–2694, 2026. <a href="https://doi.org/10.5753/sbgames.2026.23286" target="_blank" rel="noopener">doi:10.5753/sbgames.2026.23286 ↗</a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div class="credits-bar">
+    <div class="wrap">Coordenado por Geraldo Xexéo (PESC/COPPE/UFRJ) em parceria com a Faculdade de Medicina, Escola de Belas Artes, Parque Tecnológico da UFRJ e SOCERJ.</div>
+  </div>
+
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>

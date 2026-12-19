@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiscoveRx — Jogo Digital sobre Descoberta e Desenvolvimento de Fármacos</title>
+  <meta name="description" content="Jogo educacional em Unity/C# com 7 minijogos sequenciais para divulgação científica do processo de Descoberta e Desenvolvimento de Fármacos (LUDES/COPPE e ICB/UFRJ).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/discoverx/">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/discoverx/en/">
+  <link rel="icon" type="image/svg+xml" href="https://xexeo.github.io/assets/favicon.svg">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="logo.png" alt="DiscoveRx">
+        <span>DiscoveRx</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#properties">Propriedades</a>
+        <a href="#architecture">Arquitetura</a>
+        <a href="#publications">Publicações</a>
+        <a href="https://xexeo.github.io/#proprietarios">xexeo.github.io ↗</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page">PT-BR</a>
+          <a href="en/">EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Divulgação Científica · Unity / C# · COPPE/LUDES & ICB · UFRJ</div>
+          <h1>As 7 etapas da descoberta de medicamentos em formato jogável</h1>
+          <p class="lead">O DiscoveRx traduz o processo de Descoberta e Desenvolvimento de Fármacos (DDD) em 7 minijogos sequenciais — dos testes moleculares em bancada aos ensaios clínicos em humanos — usando retórica procedural para aproximar a ciência do público jovem.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://www.discoverx.com.br/" rel="noopener" target="_blank">Site Oficial (discoverx.com.br) ↗</a>
+            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.LUDES.DiscoverXGame" rel="noopener" target="_blank">Google Play (Android) ↗</a>
+            <a class="btn btn-secondary" href="https://doi.org/10.5753/sbgames_estendido.2022.226086" rel="noopener" target="_blank">Artigo SBGames 2022 (DOI) ↗</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <img class="logo-main" src="logo.png" alt="DiscoveRx logo">
+          <div class="metrics">
+            <div class="metric"><strong>7 Fases</strong><span>Minijogos sequenciais</span></div>
+            <div class="metric"><strong>4 Idiomas</strong><span>PT · EN · ES · FR</span></div>
+            <div class="metric"><strong>Unity</strong><span>C# + DOTween</span></div>
+            <div class="metric"><strong>SBGames</strong><span>Publicado em 2022</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="properties">
+      <div class="wrap">
+        <h2 class="sec-title">Propriedades do Jogo</h2>
+        <p class="sec-sub">Evolução digital para o grande público inspirada no jogo de tabuleiro acadêmico Screener (ICB/UFRJ + LUDES/COPPE).</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Retórica Procedural</span>
+            <h3>Mecânicas que ensinam ciência</h3>
+            <p>Cada minijogo encapsula os trade-offs reais da pesquisa farmacêutica: eficácia, toxicidade, atrito entre fases e tempo até a aprovação.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Modos de Jogo</span>
+            <h3>Campanha e Arcade</h3>
+            <p>Permite percorrer a jornada completa da descoberta de um fármaco no modo Campanha ou praticar etapas isoladas no modo Arcade.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Alcance Internacional</span>
+            <h3>Interface multilíngue</h3>
+            <p>Disponível em português, inglês, espanhol e francês, com publicação gratuita na Google Play.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="architecture">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura em Unity (C#)</h2>
+        <p class="sec-sub">Organização modular por cenas Unity isolando cada uma das 7 fases de desenvolvimento de fármacos sob um núcleo global compartilhado.</p>
+        <div class="arch-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img">
+  <title>DiscoveRx Unity Modular Architecture</title>
+  <rect x="0" y="0" width="900" height="230" rx="12" fill="#F4F8FC"/>
+  <rect x="24" y="20" width="852" height="54" rx="10" fill="#192A3D"/>
+  <text x="44" y="43" fill="#30D9C8" font-size="12.5" font-weight="700">NÚCLEO GLOBAL (UNITY / C# · Assets/_DiscoveRx/Global)</text>
+  <text x="44" y="62" fill="#E2E8F0" font-size="12.5">OpeningScene · MainMenu · StoryScene · Modos Campanha &amp; Arcade · Localização (PT / EN / ES / FR) · DOTween UI</text>
+
+  <path d="M450 74v18m-6-6 6 6 6-6" stroke="#2872FA" stroke-width="2.5" fill="none"/>
+
+  <rect x="24" y="96" width="852" height="112" rx="10" fill="#FFFFFF" stroke="#2872FA" stroke-width="2"/>
+  <text x="44" y="120" fill="#192A3D" font-size="12.5" font-weight="700">PIPELINE DE 7 MINIJOGOS MODULARES (Cenas phase1..phase7 + GameManager + TutorialManager)</text>
+  <g font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="40" y="136" width="106" height="54" rx="8" fill="#EFF6FF" stroke="#2872FA"/><text x="93" y="159" fill="#192A3D">Fase 1</text><text x="93" y="176" fill="#475569" font-size="10">Alvo / Triagem</text>
+    <rect x="158" y="136" width="106" height="54" rx="8" fill="#EFF6FF" stroke="#2872FA"/><text x="211" y="159" fill="#192A3D">Fase 2</text><text x="211" y="176" fill="#475569" font-size="10">Ligação</text>
+    <rect x="276" y="136" width="106" height="54" rx="8" fill="#EFF6FF" stroke="#2872FA"/><text x="329" y="159" fill="#192A3D">Fase 3</text><text x="329" y="176" fill="#475569" font-size="10">Otimização</text>
+    <rect x="394" y="136" width="106" height="54" rx="8" fill="#ECFDF5" stroke="#059669"/><text x="447" y="159" fill="#192A3D">Fase 4</text><text x="447" y="176" fill="#475569" font-size="10">Pré-clínico</text>
+    <rect x="512" y="136" width="106" height="54" rx="8" fill="#ECFDF5" stroke="#059669"/><text x="565" y="159" fill="#192A3D">Fase 5</text><text x="565" y="176" fill="#475569" font-size="10">Clínico I/II</text>
+    <rect x="630" y="136" width="106" height="54" rx="8" fill="#ECFDF5" stroke="#059669"/><text x="683" y="159" fill="#192A3D">Fase 6</text><text x="683" y="176" fill="#475569" font-size="10">Clínico III</text>
+    <rect x="748" y="136" width="112" height="54" rx="8" fill="#192A3D"/><text x="804" y="159" fill="#30D9C8">Fase 7</text><text x="804" y="176" fill="#E2E8F0" font-size="10">Aprovação</text>
+  </g>
+</svg>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Isolamento por Fase</h3>
+            <p>Cada etapa possui cena própria (<code>phase1_main_game.unity</code> … <code>phase7</code>) com seu próprio <code>GameManager</code> e <code>TutorialManager</code>, facilitando manutenção independente e balanceamento de cada minijogo.</p>
+          </article>
+          <article class="card">
+            <h3>Núcleo Compartilhado</h3>
+            <p>A pasta <code>Global/Scripts</code> concentra transições, animações via DOTween, controle de áudio, limites responsivos de tela (<code>AdjustScreenBounds</code>) e fluxo entre <code>OpeningScene</code>, <code>MainMenu</code> e <code>StoryScene</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="wrap">
+        <h2 class="sec-title">Publicação Científica (DOI verificado)</h2>
+        <p class="sec-sub">Referência verificada diretamente via <code>doi.org</code>:</p>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <strong>Um Jogo Digital para Divulgar o Processo de Descoberta e Desenvolvimento de Fármacos</strong>
+            <span class="meta">Geraldo Xexéo, Eduardo Mangeli, Pedro Nascimento, Marcus Parreiras, François Noël, Felippi Blanchard, João P. H. Baptista, Bruno D. de Paiva. <em>Anais Estendidos do XXI Simpósio Brasileiro de Jogos e Entretenimento Digital (SBGames Estendido 2022)</em>, pp. 273–277, 2022. <a href="https://doi.org/10.5753/sbgames_estendido.2022.226086" target="_blank" rel="noopener">doi:10.5753/sbgames_estendido.2022.226086 ↗</a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div class="credits-bar">
+    <div class="wrap">Desenvolvido em parceria entre o LUDES (PESC/COPPE/UFRJ — Geraldo Xexéo) e o ICB/UFRJ (François Noël).</div>
+  </div>
+
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>

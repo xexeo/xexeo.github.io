@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SokratesAI — Plataforma Inteligente de Mentoria Socrática</title>
+  <meta name="description" content="Plataforma inteligente multi-instituição e multiagente de mentoria socrática desenvolvida na COPPE/UFRJ, com gêmeo digital do estudante, RAG e governança RBAC.">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/sokratesai/">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/sokratesai/en/">
+  <link rel="icon" type="image/svg+xml" href="https://xexeo.github.io/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="logo.png" alt="SokratesAI">
+        <span>SokratesAI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#properties">Propriedades</a>
+        <a href="#architecture">Arquitetura</a>
+        <a href="#publications">Publicações</a>
+        <a href="https://xexeo.github.io/#proprietarios">xexeo.github.io ↗</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page">PT-BR</a>
+          <a href="en/">EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Plataforma Proprietária · IA Aplicada à Educação · COPPE/UFRJ</div>
+          <h1>Mentoria socrática com IA em escala multi-instituição</h1>
+          <p class="lead">O SokratesAI combina diálogo socrático e arquitetura multiagente para provocar reflexão, pensamento crítico e autonomia intelectual — guiando o estudante a construir respostas em vez de entregá-las prontas.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://sokratesai.com.br" rel="noopener" target="_blank">Abrir Aplicação ↗</a>
+            <a class="btn btn-secondary" href="https://sokrates.com.br" rel="noopener" target="_blank">Site Oficial (sokrates.com.br) ↗</a>
+            <a class="btn btn-secondary" href="https://rnpmais.rnp.br/lab/sokrates" rel="noopener" target="_blank">Piloto RNP ↗</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <img class="logo-main" src="logo.png" alt="SokratesAI logo">
+          <div class="metrics">
+            <div class="metric"><strong>19</strong><span>Universidades & IFs</span></div>
+            <div class="metric"><strong>69</strong><span>Professores avaliadores</span></div>
+            <div class="metric"><strong>81,9%</strong><span>Aderência na PoC ESR/RNP</span></div>
+            <div class="metric"><strong>IEEE</strong><span>Finalista Global 2026</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="properties">
+      <div class="wrap">
+        <h2 class="sec-title">Propriedades Principais</h2>
+        <p class="sec-sub">Projetado desde a base para operar com segurança, rastreabilidade e identidade própria em instituições de ensino superior e redes corporativas.</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Multi-instituição</span>
+            <h3>Operação multi-tenant completa</h3>
+            <p>Suporte nativo a múltiplas instituições, cursos, turmas e identidade visual institucional no cabeçalho do app, com isolamento estrito por escopo (<code>ACCESS_SCOPE</code>).</p>
+          </article>
+          <article class="card">
+            <span class="tag">Segurança & Governança</span>
+            <h3>RBAC granular e proteção anti-IDOR</h3>
+            <p>Controle de acesso baseado em papéis, guarda central contra acesso indevido a recursos, autenticação OIDC/Keycloak e Google, além de guardiões éticos de entrada e saída.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Pedagogia</span>
+            <h3>Diálogo socrático e Gêmeo Digital</h3>
+            <p>Constrói progressivamente um gêmeo digital do estudante (competências, lacunas e nível cognitivo) para personalizar perguntas, trilhas de estudo e exercícios.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Independência de IA</span>
+            <h3>Gateway Multi-LLM e Ollama local</h3>
+            <p>Os agentes recebem o modelo por injeção via Gateway — permitindo combinar APIs em nuvem ou execução 100% local via Ollama com controle de custo e privacidade.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Conhecimento</span>
+            <h3>RAG assíncrono com Qdrant + MySQL</h3>
+            <p>Ingestão assíncrona de materiais de curso em banco vetorial Qdrant com compressão seletiva de contexto, garantindo aderência à ementa do professor.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Qualidade</span>
+            <h3>Testes offline e funções de aptidão</h3>
+            <p>Fronteiras arquiteturais protegidas por funções de aptidão via AST (agentes desacoplados de Flask/MySQL) e suítes automatizadas de QA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="architecture">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura em Camadas</h2>
+        <p class="sec-sub">Backend Flask enxuto acoplado a um núcleo multiagente em LangGraph/LangChain 1.x, dois frontends React/TypeScript (<code>/app</code> para alunos e <code>/admin</code> para gestores) e persistência híbrida MySQL + Qdrant.</p>
+        <div class="arch-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img">
+  <title>SokratesAI Multi-Agent &amp; Multi-Institution Architecture</title>
+  <rect x="0" y="0" width="920" height="330" rx="12" fill="#F8FAFC"/>
+  <!-- Layer 1: Frontends -->
+  <rect x="24" y="20" width="872" height="62" rx="10" fill="#042940"/>
+  <text x="44" y="46" fill="#30D9C8" font-family="Outfit,system-ui,sans-serif" font-size="13" font-weight="700">CAMADA DE APRESENTAÇÃO · REACT + TYPESCRIPT + VITE</text>
+  <text x="44" y="67" fill="#E6EDF2" font-family="Readex Pro,system-ui,sans-serif" font-size="13">App do Aluno (/app · Diálogo, Plano, Atividades, Tema Claro/Escuro)   ·   Painel Administrativo (/admin · Instituições, Cursos, Turmas, Analytics)</text>
+
+  <!-- Arrow down -->
+  <path d="M460 82v18m-6-6 6 6 6-6" stroke="#0B7F8C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Layer 2: API & Security -->
+  <rect x="24" y="102" width="872" height="58" rx="10" fill="#FFFFFF" stroke="#0B7F8C" stroke-width="2"/>
+  <text x="44" y="126" fill="#042940" font-family="Outfit,system-ui,sans-serif" font-size="13" font-weight="700">API FLASK FINA + GOVERNANÇA MULTI-INSTITUIÇÃO</text>
+  <text x="44" y="146" fill="#556673" font-family="Readex Pro,system-ui,sans-serif" font-size="12.5">RBAC Granular · Guarda Anti-IDOR · Escopos por Instituição/Turma (ACCESS_SCOPE) · OIDC / Keycloak / Google · Feature Flags</text>
+
+  <path d="M460 160v18m-6-6 6 6 6-6" stroke="#0B7F8C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Layer 3: LangGraph Agents Core -->
+  <rect x="24" y="180" width="872" height="68" rx="10" fill="#EDF6F7" stroke="#0B7F8C" stroke-width="2"/>
+  <text x="44" y="202" fill="#042940" font-family="Outfit,system-ui,sans-serif" font-size="13" font-weight="700">NÚCLEO MULTIAGENTE (agents_core · LANGGRAPH / LANGCHAIN 1.x)</text>
+  <rect x="44" y="212" width="142" height="26" rx="6" fill="#042940"/><text x="115" y="229" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="600">intent_route (Actions)</text>
+  <text x="195" y="229" fill="#0B7F8C" font-weight="700">→</text>
+  <rect x="210" y="212" width="134" height="26" rx="6" fill="#0B7F8C"/><text x="277" y="229" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="600">filter (Guardião)</text>
+  <text x="353" y="229" fill="#0B7F8C" font-weight="700">→</text>
+  <rect x="368" y="212" width="150" height="26" rx="6" fill="#0B7F8C"/><text x="443" y="229" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="600">rag_search (Contexto)</text>
+  <text x="527" y="229" fill="#0B7F8C" font-weight="700">→</text>
+  <rect x="542" y="212" width="156" height="26" rx="6" fill="#0B7F8C"/><text x="620" y="229" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="600">select_prompt + Gêmeo</text>
+  <text x="707" y="229" fill="#0B7F8C" font-weight="700">→</text>
+  <rect x="722" y="212" width="154" height="26" rx="6" fill="#042940"/><text x="799" y="229" text-anchor="middle" fill="#30D9C8" font-size="11.5" font-weight="700">sokrates (Mentor)</text>
+
+  <path d="M230 248v16M460 248v16M700 248v16" stroke="#0B7F8C" stroke-width="2" fill="none"/>
+
+  <!-- Layer 4: Infrastructure -->
+  <rect x="24" y="266" width="276" height="46" rx="8" fill="#FFFFFF" stroke="#DBE3E9" stroke-width="1.5"/>
+  <text x="162" y="286" text-anchor="middle" fill="#042940" font-size="12.5" font-weight="700">Gateway Multi-LLM</text>
+  <text x="162" y="303" text-anchor="middle" fill="#556673" font-size="11.5">Ollama Local · APIs em Nuvem</text>
+
+  <rect x="322" y="266" width="276" height="46" rx="8" fill="#FFFFFF" stroke="#DBE3E9" stroke-width="1.5"/>
+  <text x="460" y="286" text-anchor="middle" fill="#042940" font-size="12.5" font-weight="700">MySQL Relacional</text>
+  <text x="460" y="303" text-anchor="middle" fill="#556673" font-size="11.5">Domínio, RBAC, Gêmeo Digital, Gestão</text>
+
+  <rect x="620" y="266" width="276" height="46" rx="8" fill="#FFFFFF" stroke="#DBE3E9" stroke-width="1.5"/>
+  <text x="758" y="286" text-anchor="middle" fill="#042940" font-size="12.5" font-weight="700">Qdrant Vetorial + Storage</text>
+  <text x="758" y="303" text-anchor="middle" fill="#556673" font-size="11.5">RAG Assíncrono · Chunks · S3/Local</text>
+</svg>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Orquestração LangGraph</h3>
+            <p>O fluxo de conversa percorre nós especializados (<code>intent_route</code> → <code>filter</code> → <code>rag_search</code> → <code>select_prompt</code> → <code>sokrates</code>), com suporte a Actions executadas em processo com confirmação para escrita.</p>
+          </article>
+          <article class="card">
+            <h3>Validação & Reconhecimento</h3>
+            <p>Iniciado como GT RNP Serviços Avançados (2024–2025), venceu o IEEE AI Pioneer Summit (Brasil) e o IEEE Entrepreneurship (América Latina) em 2025, foi selecionado finalista do IEEE Global Founders Showcase & Awards 2026 (Budapeste) e validado em PoC na ESR/RNP (maio/2026: 72,8% ajuda na reflexão, 72,7% utilidade, 81,9% aderência).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="wrap">
+        <h2 class="sec-title">Pesquisa e Publicações em Desenvolvimento</h2>
+        <p class="sec-sub">Concepção de Claudio Dipolitto (pós-doutorado COPPE/UFRJ) e coordenação acadêmica de Geraldo Xexéo (Programa de Engenharia de Sistemas e Computação, COPPE, Universidade Federal do Rio de Janeiro). Os trabalhos abaixo correspondem a artigos e relatórios técnicos em elaboração/revisão (sem DOI público atribuído até o momento):</p>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <strong>From Self-Study Chatbot to Institutional Socratic Mentor: A Design Science Study of Three Build Cycles of SokratesAI</strong>
+            <span class="meta">Linha de pesquisa SokratesAI — PESC/COPPE/UFRJ (manuscrito SBIE).</span>
+          </li>
+          <li class="pub-item">
+            <strong>A Bloom–IRT Matrix for Generating and Sequencing Multiple-Choice Questions with Large Language Models</strong>
+            <span class="meta">Linha de pesquisa SokratesAI — PESC/COPPE/UFRJ (manuscrito SBIE).</span>
+          </li>
+          <li class="pub-item">
+            <strong>Selective Context Compression as a Multiple-Choice Knapsack Problem for API-Hosted Large Language Models</strong>
+            <span class="meta">Linha de pesquisa SokratesAI — PESC/COPPE/UFRJ (manuscrito BRACIS).</span>
+          </li>
+          <li class="pub-item">
+            <strong>Small Models, Faithful Dialogue: Parameter-Efficient Fine-Tuning of Sub-1B Models for Hallucination Detection</strong>
+            <span class="meta">Linha de pesquisa SokratesAI — PESC/COPPE/UFRJ (manuscrito STIL).</span>
+          </li>
+          <li class="pub-item">
+            <strong>Teaching Small Models to Ask: Preference-Optimized Socratic Tutoring for Introductory Programming</strong>
+            <span class="meta">Linha de pesquisa SokratesAI — PESC/COPPE/UFRJ (manuscrito STIL).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div class="credits-bar">
+    <div class="wrap">Projeto proprietário concebido por Claudio Dipolitto com coordenação acadêmica de Geraldo Xexéo · Programa de Engenharia de Sistemas e Computação, COPPE, Universidade Federal do Rio de Janeiro.</div>
+  </div>
+
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>

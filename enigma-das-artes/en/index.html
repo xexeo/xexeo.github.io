@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enigmas da Arte: Painting Disease — Iconodiagnosis & Art History</title>
+  <meta name="description" content="Data-driven GameMaker (GML) educational game uniting iconodiagnosis, medicine, and art history (COPPE/LUDES, ICB, and EBA/UFRJ).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/enigma-das-artes/">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/enigma-das-artes/en/">
+  <link rel="icon" type="image/svg+xml" href="https://xexeo.github.io/assets/favicon.svg">
+  
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="../logo.png" alt="Enigmas da Arte">
+        <span>Enigmas da Arte</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#properties">Properties</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#publications">Publications</a>
+        <a href="https://xexeo.github.io/en/#proprietarios">xexeo.github.io ↗</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="../">PT-BR</a>
+          <a href="./" aria-current="page">EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Art, Science & Medicine · GameMaker (GML) · COPPE / ICB / EBA · UFRJ</div>
+          <h1>Iconodiagnosis at the intersection of art history and medicine</h1>
+          <p class="lead">In Enigmas da Arte: Painting Disease, players inspect classic artworks to spot clinical signs depicted by historical masters, unlocking curated entries that bridge medicine and art history.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://enigmasdaarte.com.br/jogo" rel="noopener" target="_blank">Play on the Web ↗</a>
+            <a class="btn btn-secondary" href="https://enigmasdaarte.com.br/" rel="noopener" target="_blank">Official Website (enigmasdaarte.com.br) ↗</a>
+            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.LUDES.EnigmasDaArteGame" rel="noopener" target="_blank">Google Play ↗</a>
+            <a class="btn btn-secondary" href="https://ludesufrj.itch.io/enigmas-da-arte" rel="noopener" target="_blank">itch.io ↗</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <img class="logo-main" src="../logo.png" alt="Enigmas da Arte logo">
+          <div class="metrics">
+            <div class="metric"><strong>90</strong><span>GameMaker Objects</span></div>
+            <div class="metric"><strong>19</strong><span>Rooms & Screens</span></div>
+            <div class="metric"><strong>CSV</strong><span>Artwork/Disease DB</span></div>
+            <div class="metric"><strong>Web+APK</strong><span>Cross-Platform</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="properties">
+      <div class="wrap">
+        <h2 class="sec-title">Key Properties</h2>
+        <p class="sec-sub">Interdisciplinary collaboration uniting Pharmacology (ICB), Art History (EBA), and Software & Game Engineering (LUDES/PESC/COPPE/UFRJ).</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Iconodiagnosis</span>
+            <h3>Clinical eye on fine art</h3>
+            <p>Challenges players to match historical paintings with depicted clinical signs, genetic traits, dermatological findings, and infectious diseases.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Curated Knowledge</span>
+            <h3>Paginated educational entries</h3>
+            <p>Every correct match opens a curated card detailing both the art-historical context and the medical rationale.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Gamification</span>
+            <h3>Levels, timer & achievements</h3>
+            <p>Features progressive level unlocking, a visual timer, and achievement medals/trophies (<code>obj_achievements_*</code>).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="architecture">
+      <div class="wrap">
+        <h2 class="sec-title">GameMaker (GML) Architecture</h2>
+        <p class="sec-sub">Data-driven architecture separating curatorial content (paintings, artists, diseases, and descriptions in <code>datafiles/info.csv</code>) from engine logic.</p>
+        <div class="arch-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img">
+  <title>Enigmas da Arte GameMaker Data-Driven Architecture</title>
+  <rect x="0" y="0" width="900" height="220" rx="12" fill="#FFF8EF"/>
+  <rect x="24" y="24" width="250" height="172" rx="10" fill="#16110E"/>
+  <text x="42" y="54" fill="#F59E0B" font-size="12" font-weight="700">BASE ORIENTADA A DADOS</text>
+  <text x="42" y="82" fill="#FFF6EA" font-size="13" font-weight="600">• datafiles/info.csv</text>
+  <text x="42" y="106" fill="#D6CCC2" font-size="12">Obras, autores, doenças e verbetes</text>
+  <text x="42" y="130" fill="#FFF6EA" font-size="13" font-weight="600">• pinturas_individuais/</text>
+  <text x="42" y="152" fill="#D6CCC2" font-size="12">Pranchas por fase + conquistas</text>
+  <text x="42" y="176" fill="#A89F91" font-size="11.5">Parser GML (file_text_read_all)</text>
+
+  <path d="M276 110h34m-7-6 7 6-7 6" stroke="#0F6E5D" stroke-width="2.5" fill="none"/>
+
+  <rect x="314" y="24" width="272" height="172" rx="10" fill="#FFFFFF" stroke="#0F6E5D" stroke-width="2"/>
+  <text x="332" y="54" fill="#0F6E5D" font-size="12" font-weight="700">MOTOR GAMEMAKER (GML)</text>
+  <text x="332" y="82" fill="#16110E" font-size="13" font-weight="600">• 90 Objetos · 19 Salas · 31 Scripts</text>
+  <text x="332" y="106" fill="#4A3D34" font-size="12">• obj_ControllerGame + obj_barraTempo</text>
+  <text x="332" y="128" fill="#4A3D34" font-size="12">• Conquistas (obj_achievements_*)</text>
+  <text x="332" y="150" fill="#4A3D34" font-size="12">• Verbetes paginados (Dividir_texto)</text>
+  <text x="332" y="176" fill="#786A5E" font-size="11.5">rm_fases · rm_game · rm_InfoDoenca</text>
+
+  <path d="M588 110h34m-7-6 7 6-7 6" stroke="#0F6E5D" stroke-width="2.5" fill="none"/>
+
+  <rect x="626" y="24" width="250" height="172" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <text x="644" y="54" fill="#B45309" font-size="12" font-weight="700">MULTIPLATAFORMA</text>
+  <text x="644" y="84" fill="#16110E" font-size="13" font-weight="600">• Android (Google Play / APK)</text>
+  <text x="644" y="108" fill="#4A3D34" font-size="12">com.LUDES.EnigmasDaArteGame</text>
+  <text x="644" y="136" fill="#16110E" font-size="13" font-weight="600">• Web / HTML5</text>
+  <text x="644" y="158" fill="#4A3D34" font-size="12">enigmasdaarte.com.br/jogo &amp; itch.io</text>
+</svg>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Content vs. Engine Separation</h3>
+            <p>GML scripts (<code>file_text_read_all</code>, <code>arrayDePinturas</code>, <code>Dividir_texto_paginas</code>) dynamically load <code>info.csv</code> and individual painting plates, enabling new levels without rewriting gameplay code.</p>
+          </article>
+          <article class="card">
+            <h3>State & Achievement Engine</h3>
+            <p><code>obj_ControllerGame</code> orchestrates 19 rooms (<code>rm_fases</code>, <code>rm_game</code>, <code>rm_InfoDoenca</code>, <code>rm_achievements</code>), timers, and achievement triggers, targeting both Android (APK) and HTML5 Web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="wrap">
+        <h2 class="sec-title">Scientific Production & Articles</h2>
+        <p class="sec-sub">See the project's official publications list at <a href="https://enigmasdaarte.com.br/artigos-cientificos/" target="_blank" rel="noopener">enigmasdaarte.com.br/artigos-cientificos ↗</a>. Recent team manuscript (no public DOI assigned yet):</p>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <strong>Lessons Learned from the Creation Process of an Educational Game at the Intersection of Art, Science, and Medicine</strong>
+            <span class="meta">Enigmas da Arte Team (Geraldo Xexéo, François Noël, Ana Maria Tavares Cavalcanti et al. — COPPE, ICB & EBA/UFRJ). SBGames 2026 submission (Overleaf manuscript).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div class="credits-bar">
+    <div class="wrap">Interdisciplinary UFRJ project uniting COPPE/LUDES (Geraldo Xexéo), Institute of Biomedical Sciences (François Noël), and School of Fine Arts (Ana Maria Tavares Cavalcanti).</div>
+  </div>
+
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
