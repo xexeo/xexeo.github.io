@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="715" height="176" viewBox="0 0 715 176" role="img">
+  <title>ModelTeX-idef</title>
+  <g transform="translate(12 16) scale(2.25)">
+    <rect x="2" y="2" width="60" height="60" rx="12" fill="#FFFFFF" stroke="#1B2540" stroke-width="2.5"/>
+
+    <g stroke="#1B2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="20" y="21" width="24" height="22" rx="2" fill="#F3EEFC" stroke="#7A4EC4"/>
+      <path d="M7 32h12m-3.5-3 3.5 3-3.5 3"/>
+      <path d="M44 32h12m-3.5-3 3.5 3-3.5 3"/>
+      <path d="M32 8v12m-3-3.5 3 3.5 3-3.5"/>
+      <path d="M32 56V44m-3 3.5 3-3.5 3 3.5"/>
+    </g>
+    <path fill="#E08A2E" d="M53.5 5.5q1.1 4.2 5.3 5.3-4.2 1.1-5.3 5.3-1.1-4.2-5.3-5.3 4.2-1.1 5.3-5.3Z"/>
+  </g>
+  <text x="184" y="96" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.2">ModelTeX<tspan fill="#7A4EC4">-idef</tspan></text>
+  <rect x="188" y="128" width="44" height="4" rx="2" fill="#E08A2E"/>
+  <text x="246" y="137" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.0">IDEF FAMILY · LaTeX / TikZ</text>
+</svg>

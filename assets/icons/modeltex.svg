@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="665" height="176" viewBox="0 0 665 176" role="img">
   <title>ModelTeX</title>
-  <!-- Icon badge -->
   <g transform="translate(12 16) scale(2.25)">
     <rect x="2" y="2" width="60" height="60" rx="12" fill="#FFFFFF" stroke="#1B2540" stroke-width="2.5"/>
+
     <g stroke="#1B2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M27 20h9"/>
       <path d="M33.5 17.5L36.5 20l-3 2.5"/>
@@ -17,10 +17,9 @@
     <circle cx="45" cy="20" r="7.2" fill="#E9F5F2" stroke="#2E7D6B" stroke-width="2.4"/>
     <polygon points="19,36.5 27.5,45 19,53.5 10.5,45" fill="#FDF0E6" stroke="#D35400" stroke-width="2.4" stroke-linejoin="round"/>
     <rect x="37.5" y="38.5" width="15" height="13" rx="3.5" fill="#EAF3FB" stroke="#1F6FB2" stroke-width="2.4"/>
+    <path fill="#E08A2E" d="M53.5 5.5q1.1 4.2 5.3 5.3-4.2 1.1-5.3 5.3-1.1-4.2-5.3-5.3 4.2-1.1 5.3-5.3Z"/>
   </g>
-  <!-- Wordmark with classic lowered E in TeX -->
   <text x="184" y="94" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="86" font-weight="700" letter-spacing="-1.5">Model<tspan fill="#5B3FC4" dx="3">T</tspan><tspan fill="#5B3FC4" dy="12" dx="-1">E</tspan><tspan fill="#5B3FC4" dy="-12" dx="1">X</tspan></text>
-  <!-- Accent bar & subtitle -->
   <rect x="188" y="131" width="44" height="4" rx="2" fill="#E08A2E"/>
-  <text x="246" y="140" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.1">LATEX / TIKZ MODELING DIAGRAMS</text>
+  <text x="246" y="140" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.0">LATEX / TIKZ MODELING DIAGRAMS</text>
 </svg>

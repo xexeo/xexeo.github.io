@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="176" viewBox="0 0 825 176" role="img">
+  <title>ModelTeX-pertcpm</title>
+  <g transform="translate(12 16) scale(2.25)">
+    <rect x="2" y="2" width="60" height="60" rx="12" fill="#FFFFFF" stroke="#1B2540" stroke-width="2.5"/>
+
+    <g stroke="#1B2540" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M20 28l9-8M41 20l5 8" stroke="#94A3B8" stroke-width="2"/>
+      <path d="M20 36l9 8h12l5-8" stroke="#D35400" stroke-width="3"/>
+      <rect x="8" y="26" width="12" height="12" rx="2" fill="#FDF0E6" stroke="#D35400"/>
+      <rect x="29" y="13" width="12" height="11" rx="2" fill="#F8FAFC" stroke="#64748B"/>
+      <rect x="29" y="39" width="12" height="11" rx="2" fill="#FDF0E6" stroke="#D35400"/>
+      <rect x="45" y="26" width="12" height="12" rx="2" fill="#FDF0E6" stroke="#D35400"/>
+    </g>
+    <path fill="#E08A2E" d="M53.5 5.5q1.1 4.2 5.3 5.3-4.2 1.1-5.3 5.3-1.1-4.2-5.3-5.3 4.2-1.1 5.3-5.3Z"/>
+  </g>
+  <text x="184" y="96" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.2">ModelTeX<tspan fill="#D35400">-pertcpm</tspan></text>
+  <rect x="188" y="128" width="44" height="4" rx="2" fill="#E08A2E"/>
+  <text x="246" y="137" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.0">PERT / CPM NETWORKS · LaTeX / TikZ</text>
+</svg>

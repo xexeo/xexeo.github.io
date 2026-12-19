@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="176" viewBox="0 0 695 176" role="img">
+  <title>ModelTeX-dfd</title>
+  <g transform="translate(12 16) scale(2.25)">
+    <rect x="2" y="2" width="60" height="60" rx="12" fill="#FFFFFF" stroke="#1B2540" stroke-width="2.5"/>
+
+    <g stroke="#1B2540" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="18" cy="32" r="9" fill="#FDEEEE" stroke="#C0392B"/>
+      <path d="M40 25h15M40 39h15M40 25v14" stroke="#C0392B"/>
+      <path d="M25 23c5-5 10-5 15-2m-4.5 1 4.5-1-1.5-4"/>
+      <path d="M40 43c-5 5-10 5-15 1m4.5-1-4.5 1 1.5 4"/>
+    </g>
+    <path fill="#E08A2E" d="M53.5 5.5q1.1 4.2 5.3 5.3-4.2 1.1-5.3 5.3-1.1-4.2-5.3-5.3 4.2-1.1 5.3-5.3Z"/>
+  </g>
+  <text x="184" y="96" fill="#1B2540" font-family="Bahnschrift, 'Segoe UI', system-ui, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.2">ModelTeX<tspan fill="#C0392B">-dfd</tspan></text>
+  <rect x="188" y="128" width="44" height="4" rx="2" fill="#E08A2E"/>
+  <text x="246" y="137" fill="#4F5D75" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="2.0">DATA FLOW DIAGRAMS · LaTeX / TikZ</text>
+</svg>
