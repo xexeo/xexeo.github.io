@@ -147,6 +147,14 @@ h2.sec-title { font-size: clamp(1.45rem, 2.5vw, 1.95rem); color: var(--ink); fon
 .proj-links a.live:hover { background: var(--ink); color: #FFF; text-decoration: none; }
 .proj-links a.src { color: var(--soft); font-weight: 600; }
 
+/* ModelTeX dedicated section */
+.mt-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap; margin-bottom: 24px;
+}
+.mt-head-logo { height: 64px; width: auto; max-width: 100%; display: block; margin-bottom: 10px; }
+.mt-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
 /* Labs */
 .labs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
 .lab-card {
