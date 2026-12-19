@@ -140,6 +140,34 @@ h2.sec-title { font-size: clamp(1.45rem, 2.5vw, 1.95rem); color: var(--brand); f
 .pub-item strong { color: var(--brand); }
 .pub-item .meta { display: block; font-size: 0.84rem; color: var(--soft); margin-top: 4px; }
 
+.award-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-top: 4px solid #D97706;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(4, 41, 64, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.award-year {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9A5B00;
+  background: #FEF3C7;
+  border: 1px solid #F6D88C;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.award-card h3 { font-size: 1.06rem; color: var(--brand); }
+.award-card p { font-size: 0.92rem; color: var(--soft); flex: 1; }
+.award-card a { font-size: 0.86rem; font-weight: 700; margin-top: 4px; }
+
 .credits-bar {
   background: var(--tint); border-top: 1px solid var(--border);
   padding: 22px 0; font-size: 0.88rem; color: var(--soft); text-align: center;
